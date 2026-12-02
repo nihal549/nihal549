@@ -6,11 +6,9 @@
 
 <br/>
 
-<!-- Replace with your links -->
 <a href="https://linkedin.com/in/nihal-bangaru-39178320b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://nihal-portfolio.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://twitter.com/your_handle"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white"/></a>
-<a href="mailto:nihalbangaaram123@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="mailto:nihalbangaru2000@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
 
@@ -50,8 +48,7 @@ I design and build backend systems that stay correct under load — REST APIs, e
 
 **Messaging**
 
-<img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/> <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white"/>
-
+<img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/>
 </td>
 <td valign="top" width="50%">
 
@@ -61,7 +58,7 @@ I design and build backend systems that stay correct under load — REST APIs, e
 
 **Tools**
 
-<img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white"/> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white"/> <img src="https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white"/> <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white"/> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white"/>  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white"/>
 
 **Frontend**
 
@@ -75,25 +72,8 @@ I design and build backend systems that stay correct under load — REST APIs, e
 
 
 
-## `03` GitHub Analytics
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=nihal235&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nihal235&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=your-username&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nihal235&theme=tokyo-night&hide_border=true" width="95%" />
-
-<!-- Requires a scheduled GitHub Action in this repo to generate the snake SVG -->
-<img src="https://raw.githubusercontent.com/your-username/your-username/output/github-contribution-grid-snake-dark.svg" width="95%" />
-
-</div>
-
-<br/>
-
-## `04` Backend Engineering Philosophy
+## `03` Backend Engineering Philosophy
 
 <table>
 <tr>
@@ -118,54 +98,6 @@ If it's not logged, traced, or metriced, it doesn't exist in production. Securit
 </tr>
 </table>
 
-<br/>
 
-## `05` Architecture Interests
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Microservices-2c5364?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Event_Driven_Architecture-2c5364?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/CQRS-2c5364?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Docker-2c5364?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Kubernetes-2c5364?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Distributed_Systems-2c5364?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DDD-2c5364?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/High_Availability-2c5364?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Caching-2c5364?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/API_Gateway-2c5364?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Load_Balancing-2c5364?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Reverse_Proxy-2c5364?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Cloud_Native-2c5364?style=for-the-badge"/>
-
-</div>
-
-<br/>
-
-## `06` Fun Section
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=4000&pause=2000&color=8B949E&center=true&vCenter=true&width=700&lines=%22Great+backend+systems+are+invisible+when+they+work%2C+and+unforgettable+when+they+don't.%22" alt="Quote" />
-
-</div>
-
-<br/>
-
-## `07` Connect With Me
-
-<div align="center">
-
-<!-- Replace with your links -->
-<a href="https://linkedin.com/in/nihal-bangaru-39178320b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://nihal-portfolio.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://twitter.com/your_handle"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white"/></a>
-<a href="mailto:nihalbangaaram123@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=nihal235&label=Profile+Views&color=2c5364&style=flat-square" alt="Profile Views" />
-
-</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
